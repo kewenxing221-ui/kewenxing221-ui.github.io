@@ -150,14 +150,23 @@ a.contact-icon-button { cursor: pointer; }
 .timeline-left .timeline-highlights li::before { right: 0; }
 .timeline-right .timeline-highlights li::before { left: 0; }
 .timeline-outcome { color: #415760; }
-.research-image-link { display: block; align-self: start; margin: 5px 0; }
+.research-image-link, .research-materials { width: min(100%, 340px); margin: 5px 0; }
+.research-image-link { display: block; align-self: start; }
 .timeline-left .research-image-link { grid-column: 3; grid-row: 1; justify-self: start; }
-.timeline-right .research-image-link { grid-column: 1; grid-row: 1; justify-self: end; }
+.timeline-right .research-image-link, .research-materials { grid-column: 1; grid-row: 1; justify-self: end; }
 .research-image-link:hover { text-decoration: none; }
-.research-image { width: 250px; height: 162px; display: block; object-fit: contain; border: 1px solid #d1d9d7; background: #fff; box-shadow: 0 5px 14px rgba(25, 55, 67, .08); transition: border-color .2s ease, transform .2s ease; }
-.research-image-link:hover .research-image { border-color: #9bb0b3; transform: translateY(-1px); }
-.research-image-wide .research-image { width: 100%; height: auto; }
-.research-materials { grid-column: 1; grid-row: 1; justify-self: end; width: min(100%, 290px); margin: 5px 0; }
+.research-image, .research-materials .media-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border: 1px solid #d1d9d7;
+  background: #fff;
+  box-shadow: 0 5px 14px rgba(25, 55, 67, .08);
+  transition: border-color .2s ease;
+}
+.research-image-link:hover .research-image { border-color: #9bb0b3; }
 .research-workflow-link { display: inline-block; margin-top: 4px; font-size: 11px; }
 #aircraft-research, #aircraft-publication { scroll-margin-top: 76px; }
 
@@ -212,9 +221,7 @@ footer { border-top: 1px solid var(--line); background: #eeefeb; }
   .timeline-left .timeline-copy, .timeline-right .timeline-copy { text-align: left; }
   .timeline-left .timeline-highlights li, .timeline-right .timeline-highlights li { padding-right: 0; padding-left: 13px; }
   .timeline-left .timeline-highlights li::before, .timeline-right .timeline-highlights li::before { right: auto; left: 0; }
-  .timeline-left .research-image-link, .timeline-right .research-image-link { width: fit-content; margin-top: 11px; }
-  .research-materials { margin-top: 11px; }
-  .research-image { width: 150px; height: 98px; }
+  .research-image-link, .research-materials { margin-top: 11px; }
   .awards-list li { grid-template-columns: 52px minmax(0, 1fr) 106px; gap: 14px; }
   .award-image { width: 106px; height: 72px; }
   .footer-inner { grid-template-columns: 1fr; align-items: start; }
@@ -236,13 +243,10 @@ footer { border-top: 1px solid var(--line); background: #eeefeb; }
   .publication-with-figure .media-preview { width: min(100%, 290px); }
   .publication-footer { grid-template-columns: auto 1fr; }
   .publication-footer strong { grid-column: 2; grid-row: 1; justify-self: end; }
-  .research-image { width: 150px; height: 98px; }
   .awards-list li { grid-template-columns: 44px minmax(0, 1fr); gap: 12px; }
   .award-image-link { grid-column: 2; grid-row: 2; justify-self: start; margin-top: 5px; }
   .award-image { width: min(100%, 220px); height: auto; max-height: 145px; }
 }
-
-.research-image-link.research-image-wide { width: min(100%, 340px); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
