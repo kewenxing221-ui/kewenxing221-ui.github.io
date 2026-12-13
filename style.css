@@ -156,8 +156,8 @@ a.contact-icon-button { cursor: pointer; }
 .research-image-link:hover { text-decoration: none; }
 .research-image { width: 250px; height: 162px; display: block; object-fit: contain; border: 1px solid #d1d9d7; background: #fff; box-shadow: 0 5px 14px rgba(25, 55, 67, .08); transition: border-color .2s ease, transform .2s ease; }
 .research-image-link:hover .research-image { border-color: #9bb0b3; transform: translateY(-1px); }
-.research-noise-framework { width: min(100%, 290px); aspect-ratio: 1141 / 330; overflow: hidden; }
-.research-noise-framework .research-image { width: 100%; height: auto; transform: translateY(-32%); }
+.research-image-link.research-image-wide { width: min(100%, 340px); }
+.research-image-wide .research-image { width: 100%; height: auto; }
 .research-materials { grid-column: 1; grid-row: 1; justify-self: end; width: min(100%, 290px); margin: 5px 0; }
 .research-workflow-link { display: inline-block; margin-top: 4px; font-size: 11px; }
 #aircraft-research, #aircraft-publication { scroll-margin-top: 76px; }
@@ -216,7 +216,6 @@ footer { border-top: 1px solid var(--line); background: #eeefeb; }
   .timeline-left .research-image-link, .timeline-right .research-image-link { width: fit-content; margin-top: 11px; }
   .research-materials { margin-top: 11px; }
   .research-image { width: 150px; height: 98px; }
-  .timeline-left .research-noise-framework { width: min(100%, 290px); }
   .awards-list li { grid-template-columns: 52px minmax(0, 1fr) 106px; gap: 14px; }
   .award-image { width: 106px; height: 72px; }
   .footer-inner { grid-template-columns: 1fr; align-items: start; }
