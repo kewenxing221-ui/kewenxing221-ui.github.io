@@ -156,10 +156,21 @@ a.contact-icon-button { cursor: pointer; }
 .research-image-link:hover { text-decoration: none; }
 .research-image { width: 250px; height: 162px; display: block; object-fit: contain; border: 1px solid #d1d9d7; background: #fff; box-shadow: 0 5px 14px rgba(25, 55, 67, .08); transition: border-color .2s ease, transform .2s ease; }
 .research-image-link:hover .research-image { border-color: #9bb0b3; transform: translateY(-1px); }
+.research-noise-framework { width: min(100%, 290px); aspect-ratio: 1141 / 330; overflow: hidden; }
+.research-noise-framework .research-image { width: 100%; height: auto; transform: translateY(-32%); }
+.research-materials { grid-column: 1; grid-row: 1; justify-self: end; width: min(100%, 290px); margin: 5px 0; }
+.research-workflow-link { display: inline-block; margin-top: 4px; font-size: 11px; }
+#aircraft-research, #aircraft-publication { scroll-margin-top: 76px; }
+
+.media-preview { display: block; min-width: 0; font-size: 12px; }
+.media-preview img { display: block; width: 100%; height: auto; border: 1px solid #d1d9d7; background: #fff; }
+.media-preview span { display: inline-block; margin-top: 5px; }
+.media-preview:hover img { border-color: #9bb0b3; }
 
 .section-note { margin: -15px 0 25px 36px; color: var(--muted); font-size: 11px; }
 .publication-list { display: grid; gap: 16px; }
 .publication-row { padding: 0 0 18px; border-bottom: 1px solid #e1e3e1; }
+.publication-with-figure { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30%); gap: 24px; align-items: start; }
 .publication-copy { padding: 3px 0 2px; }
 .publication-copy h3 { margin: 0 0 6px; font-size: 16px; line-height: 1.35; }
 .authors { margin: 0; color: #4d5b62; font-size: 12px; }
@@ -171,7 +182,7 @@ a.contact-icon-button { cursor: pointer; }
 
 .awards-section { padding-bottom: 70px; }
 .awards-list { margin: 0; padding: 0; list-style: none; }
-.awards-list li { display: grid; grid-template-columns: 58px minmax(0, 1fr) 124px; gap: 18px; align-items: center; min-height: 92px; padding: 13px 0; border-bottom: 1px dashed #d4d8d6; }
+.awards-list li { display: grid; grid-template-columns: 74px minmax(0, 1fr) 124px; gap: 18px; align-items: center; min-height: 92px; padding: 13px 0; border-bottom: 1px dashed #d4d8d6; }
 .awards-list li > span { color: var(--navy); font-size: 12px; font-weight: 700; }
 .awards-list p { margin: 0; color: var(--muted); font-size: 12px; }
 .awards-list strong { color: var(--ink); font-size: 14px; }
@@ -203,7 +214,9 @@ footer { border-top: 1px solid var(--line); background: #eeefeb; }
   .timeline-left .timeline-highlights li, .timeline-right .timeline-highlights li { padding-right: 0; padding-left: 13px; }
   .timeline-left .timeline-highlights li::before, .timeline-right .timeline-highlights li::before { right: auto; left: 0; }
   .timeline-left .research-image-link, .timeline-right .research-image-link { width: fit-content; margin-top: 11px; }
+  .research-materials { margin-top: 11px; }
   .research-image { width: 150px; height: 98px; }
+  .timeline-left .research-noise-framework { width: min(100%, 290px); }
   .awards-list li { grid-template-columns: 52px minmax(0, 1fr) 106px; gap: 14px; }
   .award-image { width: 106px; height: 72px; }
   .footer-inner { grid-template-columns: 1fr; align-items: start; }
@@ -221,6 +234,8 @@ footer { border-top: 1px solid var(--line); background: #eeefeb; }
   .contact-icon-circle { width: 49px; height: 49px; }
   .content-shell { width: min(100% - 28px, 960px); }
   .section-title { font-size: 23px; }
+  .publication-with-figure { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .publication-with-figure .media-preview { width: min(100%, 290px); }
   .publication-footer { grid-template-columns: auto 1fr; }
   .publication-footer strong { grid-column: 2; grid-row: 1; justify-self: end; }
   .research-image { width: 150px; height: 98px; }
