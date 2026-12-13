@@ -156,7 +156,6 @@ a.contact-icon-button { cursor: pointer; }
 .research-image-link:hover { text-decoration: none; }
 .research-image { width: 250px; height: 162px; display: block; object-fit: contain; border: 1px solid #d1d9d7; background: #fff; box-shadow: 0 5px 14px rgba(25, 55, 67, .08); transition: border-color .2s ease, transform .2s ease; }
 .research-image-link:hover .research-image { border-color: #9bb0b3; transform: translateY(-1px); }
-.research-image-link.research-image-wide { width: min(100%, 340px); }
 .research-image-wide .research-image { width: 100%; height: auto; }
 .research-materials { grid-column: 1; grid-row: 1; justify-self: end; width: min(100%, 290px); margin: 5px 0; }
 .research-workflow-link { display: inline-block; margin-top: 4px; font-size: 11px; }
@@ -242,6 +241,8 @@ footer { border-top: 1px solid var(--line); background: #eeefeb; }
   .award-image-link { grid-column: 2; grid-row: 2; justify-self: start; margin-top: 5px; }
   .award-image { width: min(100%, 220px); height: auto; max-height: 145px; }
 }
+
+.research-image-link.research-image-wide { width: min(100%, 340px); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
